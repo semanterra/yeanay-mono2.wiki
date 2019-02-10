@@ -1,0 +1,1 @@
+![maintainer modules](https://github.com/semanterra/yeanay-commons/blob/master/doc/appStructure/graffle-exports/maintainer-modules.svg)
